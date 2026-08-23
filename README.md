@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Sahil Hirawe</h1>
-<h3 align="center">🚀 About Me I'm a 2nd-year BTech CSE (AI-ML) student with a deep passion for training models and building intelligent systems. My playground is Python, and I'm currently focused on mastering the foundations of Machine Learning, from data preprocessing to model evaluation.</h3>
+<h3 align="center">🚀 About Me I'm a 3rd-year BTech CSE (AI-ML) student with a deep passion for training models and building intelligent systems. My playground is Python, and I'm currently focused on mastering the foundations of Machine Learning, from data preprocessing to model evaluation.</h3>
 
 - 🔭 I’m currently working on **Building foundational ML models and exploring neural networks.**
 
